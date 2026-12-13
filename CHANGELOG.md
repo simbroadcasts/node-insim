@@ -1,5 +1,11 @@
 # node-insim
 
+## 6.7.1
+
+### Patch Changes
+
+- [`7dd04e9`](https://github.com/simbroadcasts/node-insim/commit/7dd04e92626d80a7f750bd3eea2ae4e500275de1) Thanks [@mkapal](https://github.com/mkapal)! - Bump parse-lfs-message to 1.3.1. This fixes an issue with decoding € symbol in LFS strings when using code page CP1250
+
 ## 6.7.0
 
 ### Minor Changes
